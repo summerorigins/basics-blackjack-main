@@ -1,0 +1,148 @@
+<!--  All HTML files begin with the following line: -->
+<!DOCTYPE html>
+<!-- This indicates that the rest of the lines that follow are to be interpreted as HTML. It tells the browser about what document type to expect. -->
+
+<!-- All text enclosed in angled brackets are known as HTML element tags. There are usually, but not always, starting and closing element "tags", each representing a HTML element.
+The <html> element is known as the root element of a HTML page. All other elements are encased within it. -->
+<html>
+  <!-- The <head> element contains meta information about the HTML page, information that is not rendered or displayed by the browser -->
+  <head>
+    <!-- The <title> element specifies a title for the HTML page (which is shown in the browser's title bar or in the page's tab) and is the default name given to a bookmark of a webpage. -->
+    <title>Summer's Late Night Radio</title>
+    <!-- The <style> element contains information relating to the layout and style of the webpage. The syntax within a <style> tag is referred to as CSS - Cascading Style Sheets. -->
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        background-image: url("./png/bg-image.gif");
+        background-repeat: no-repeat;
+        background-position: top;
+        background-attachment: fixed;
+        background-size: 100%;
+        background-color: rgb(19, 11, 11);
+        color: antiquewhite;
+        font-family: sans-serif;
+        margin-left: 30px;
+        margin-right: 30px;
+      }
+
+      #header {
+        text-align: center;
+      }
+
+      #container {
+        text-align: center;
+        background-color: rgb(39, 61, 52);
+        border-radius: 50px;
+        border-style: solid;
+        border-width: 25px;
+        border-color: rgb(49, 30, 27);
+        color: antiquewhite;
+        margin: 40px auto;
+        max-width: 720px;
+        padding: 15px 20px;
+      }
+
+      button {
+        color: rgb(72, 12, 12);
+        background-color: antiquewhite;
+        border-radius: 10px;
+        border-color: antiquewhite;
+        border-width: 5px;
+        font-size: 25px;
+        line-height: 45px;
+        margin: 0 0 23px 0;
+        padding: 0 10px;
+      }
+    </style>
+  </head>
+
+  <!-- The <body> element defines the document's body, and is a container for all the visible contents that will be rendered by the browser.  -->
+  <body>
+    <!-- The <h1> element defines a large heading. There are 6 pre-set header elements, <h1> to <h6> -->
+    <h1 id="header">Summer's Late Night Radio</h1>
+    <!-- The <div> tag defines a division or a section in an HTML document, and is commonly use as a "container" for nested HTML elements. -->
+    <div id="container">
+      <div id="song-block1"><h2>Song Block 1</h2></div>
+      <br />
+      <button id="draw-club">♥ Draw a Card ♥</button>
+      <button id="reset-club">♥ Reset ♥</button>
+      <br/>
+    </div>
+    <div id = "container">
+      <div id="c1"><h2>The Phone Rings</h2></div>
+      <br/>
+      <!-- Add the AJQK draw here-->
+      <button id="caller1"><b>Who's Calling?</b></button>
+      <div id="c1ID"></div>
+      <br/>
+      <button id="c1prompt">They need someone to talk to</button>
+      <div id="c1question"></div>
+      <!--DICE ROLL HERE-->
+      <br/>
+      <button id="c1song">They may ask for a song</button>
+      <div id="c1request"></div>
+      <button id="reset-c1">Reset Call</button>
+    </div>
+    <div id="container">
+      <div id="song-block2"><h2>Song Block 2</h2></div>
+      <br />
+      <button id="draw-dia">♦ Draw a Card ♦</button>
+      <button id="reset-dia">♦ Reset ♦</button>
+    </div>
+
+    <script src="script.js"></script>
+    <!--CLUBS DRAW AND RESET-->
+    <script>
+      var sb1Card = document.querySelector("#song-block1");
+
+      var resetSB1 = document.querySelector("#reset-club");
+      resetSB1.addEventListener("click", function () {
+        resetClub();
+      });
+
+      //hit button
+      var drawClubCard = document.querySelector("#draw-club");
+      drawClubCard.addEventListener("click", function () {
+        drawClub();
+        showClub();
+      });
+
+      var drawCaller1 = document.querySelector("#caller1");
+      var c1Card = document.querySelector("#c1ID");
+      drawCaller1.addEventListener("click", function(){
+        drawC1();
+        showC1();
+      });
+
+      var resetCall1 = document.querySelector("#reset-c1");
+      resetC1/addEventListener("click", function(){
+        resetC1();
+      });
+
+    </script>
+
+<!-- DIAMONDS-->
+    <script>
+      var sb2Card = document.querySelector("#song-block2");
+
+      var resetSB2 = document.querySelector("#reset-dia");
+      resetSB2.addEventListener("click", function () {
+        resetDia();
+        makeDiaDeck();
+        shuffleDia(makeDiaDeck());
+      });
+
+      //hit button
+      var drawClubCard = document.querySelector("#draw-dia");
+      drawClubCard.addEventListener("click", function () {
+        //currentPlayer = 1;
+        drawDia();
+        showDia();
+      });
+
+    </script>
+  </body>
+</html>
