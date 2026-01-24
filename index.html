@@ -45,6 +45,19 @@ The <html> element is known as the root element of a HTML page. All other elemen
         padding: 15px 20px;
       }
 
+      #container2 {
+        text-align: center;
+        background-color: rgb(89, 43, 68);
+        border-radius: 50px;
+        border-style: solid;
+        border-width: 25px;
+        border-color: rgb(49, 30, 27);
+        color: antiquewhite;
+        margin: 40px auto;
+        max-width: 720px;
+        padding: 15px 20px;
+      }
+
       button {
         color: rgb(72, 12, 12);
         background-color: antiquewhite;
@@ -64,44 +77,122 @@ The <html> element is known as the root element of a HTML page. All other elemen
     <!-- The <h1> element defines a large heading. There are 6 pre-set header elements, <h1> to <h6> -->
     <h1 id="header">Summer's Late Night Radio</h1>
     <!-- The <div> tag defines a division or a section in an HTML document, and is commonly use as a "container" for nested HTML elements. -->
-    <div id="container">
-      <div id="song-block1"><h2>Song Block 1</h2></div>
+    <!--FIRST SONG BLOCK-->
+      <div id="container">
+      <div id="song-block1"><h2>♫⋆｡♪ ₊˚♬ ﾟ. Song Block 1 ♫⋆｡♪ ₊˚♬ ﾟ.</h2></div>
       <br />
-      <button id="draw-club">♥ Draw a Card ♥</button>
-      <button id="reset-club">♥ Reset ♥</button>
+      <div id="sb1"></div>
+      <br />
+      <button id="draw-club">♣ Draw a Card ♣</button>
       <br/>
     </div>
+    <!-- FIRST CALLER-->
     <div id = "container">
-      <div id="c1"><h2>The Phone Rings</h2></div>
+      <div id="c1"><h2>. ₊˚ ☎︎₊˚✧ ﾟ. The Phone Rings . ₊˚ ☎︎₊˚✧ ﾟ.</h2></div>
       <br/>
       <!-- Add the AJQK draw here-->
       <button id="caller1"><b>Who's Calling?</b></button>
       <div id="c1ID"></div>
       <br/>
-      <button id="c1prompt">They need someone to talk to</button>
-      <div id="c1question"></div>
+      <button id="q1Button">They need someone to talk to</button>
+      <div id="question1"></div>
       <!--DICE ROLL HERE-->
       <br/>
-      <button id="c1song">They may ask for a song</button>
-      <div id="c1request"></div>
-      <button id="reset-c1">Reset Call</button>
-    </div>
-    <div id="container">
-      <div id="song-block2"><h2>Song Block 2</h2></div>
-      <br />
-      <button id="draw-dia">♦ Draw a Card ♦</button>
-      <button id="reset-dia">♦ Reset ♦</button>
+      <button id="s1Button">They may ask for a song</button>
+      <div id="songReq1"></div>
+      <br/>
     </div>
 
+    <!--SECOND SONG BLOCK-->
+    <div id="container2">
+      <div id="song-block2"><h2>♫⋆｡♪ ₊˚♬ ﾟ. Song Block 2 ♫⋆｡♪ ₊˚♬ ﾟ.</h2></div>
+      <br />
+      <div id="sb2"></div>
+      <br />
+      <button id="draw-dia">♦ Draw a Card ♦</button>
+      <br/>
+    </div>
+
+    <!-- SECOND CALLER-->
+    <div id = "container2">
+      <div id="c2"><h2>. ₊˚ ☎︎₊˚✧ ﾟ. The Phone Rings . ₊˚ ☎︎₊˚✧ ﾟ.</h2></div>
+      <br/>
+      <!-- Add the AJQK draw here-->
+      <button id="caller2"><b>Who's Calling?</b></button>
+      <div id="c2ID"></div>
+      <br/>
+      <button id="q2Button">They need someone to talk to</button>
+      <div id="question2"></div>
+      <!--DICE ROLL HERE-->
+      <br/>
+      <button id="s2Button">They may ask for a song</button>
+      <div id="songReq2"></div>
+      <br/>
+    </div>
+
+    <!--THIRD SONG BLOCK-->
+    <div id="container">
+      <div id="song-block3"><h2>♫⋆｡♪ ₊˚♬ ﾟ. Song Block 3 ♫⋆｡♪ ₊˚♬ ﾟ.</h2></div>
+      <br />
+      <div id="sb3"></div>
+      <br />
+      <button id="draw-spade">♠ Draw a Card ♠</button>
+      <br/>
+    </div>
+
+    <!-- THIRD CALLER-->
+    <div id = "container">
+      <div id="c3"><h2>. ₊˚ ☎︎₊˚✧ ﾟ. The Phone Rings . ₊˚ ☎︎₊˚✧ ﾟ.</h2></div>
+      <br/>
+      <!-- Add the AJQK draw here-->
+      <button id="caller3"><b>Who's Calling?</b></button>
+      <div id="c3ID"></div>
+      <br/>
+      <button id="q3Button">They need someone to talk to</button>
+      <div id="question3"></div>
+      <!--DICE ROLL HERE-->
+      <br/>
+      <button id="s3Button">They may ask for a song</button>
+      <div id="songReq3"></div>
+      <br/>
+    </div>
+
+    <!--FOURTH SONG BLOCK-->
+    <div id="container2">
+      <div id="song-block4"><h2>♫⋆｡♪ ₊˚♬ ﾟ. Song Block 4 ♫⋆｡♪ ₊˚♬ ﾟ.</h2></div>
+      <br />
+      <div id="sb4"></div>
+      <br />
+      <button id="draw-heart">♥ Draw a Card ♥</button>
+      <br/>
+    </div>
+
+    <!-- THIRD CALLER-->
+    <div id = "container2">
+      <div id="c4"><h2>. ₊˚ ☎︎₊˚✧ ﾟ. The Phone Rings . ₊˚ ☎︎₊˚✧ ﾟ.</h2></div>
+      <br/>
+      <!-- Add the AJQK draw here-->
+      <button id="caller4"><b>Who's Calling?</b></button>
+      <div id="c4ID"></div>
+      <br/>
+      <button id="q4Button">They need someone to talk to</button>
+      <div id="question4"></div>
+      <!--DICE ROLL HERE-->
+      <br/>
+      <button id="s4Button">They may ask for a song</button>
+      <div id="songReq4"></div>
+      <br/>
+    </div>
+    
     <script src="script.js"></script>
     <!--CLUBS DRAW AND RESET-->
     <script>
-      var sb1Card = document.querySelector("#song-block1");
+      var sb1Card = document.querySelector("#sb1");
 
-      var resetSB1 = document.querySelector("#reset-club");
-      resetSB1.addEventListener("click", function () {
-        resetClub();
-      });
+      //var resetSB1 = document.querySelector("#reset-club");
+      //resetSB1.addEventListener("click", function () {
+      //  resetClub();
+      //});
 
       //hit button
       var drawClubCard = document.querySelector("#draw-club");
@@ -117,32 +208,134 @@ The <html> element is known as the root element of a HTML page. All other elemen
         showC1();
       });
 
-      var resetCall1 = document.querySelector("#reset-c1");
-      resetC1/addEventListener("click", function(){
-        resetC1();
-      });
+      var drawQues1 = document.querySelector("#q1Button");
+      var ques1 = document.querySelector("#question1");
+      drawQues1.addEventListener("click", function(){
+        resetQ1();
+        drawQ1();
+        showQ1();
+      })
+
+      
+      var songReq1 = document.querySelector("#s1Button");
+      var sReq1 = document.querySelector("#songReq1")
+      songReq1.addEventListener("click", function(){
+        resetS1();
+        drawS1();
+        showS1();
+      })
 
     </script>
 
-<!-- DIAMONDS-->
-    <script>
-      var sb2Card = document.querySelector("#song-block2");
 
-      var resetSB2 = document.querySelector("#reset-dia");
-      resetSB2.addEventListener("click", function () {
-        resetDia();
-        makeDiaDeck();
-        shuffleDia(makeDiaDeck());
-      });
+<!-- DIAMONDS DRAW AND RESET-->
+    <script>
+      var sb2Card = document.querySelector("#sb2");
 
       //hit button
-      var drawClubCard = document.querySelector("#draw-dia");
-      drawClubCard.addEventListener("click", function () {
-        //currentPlayer = 1;
+      var drawDiaCard = document.querySelector("#draw-dia");
+      drawDiaCard.addEventListener("click", function () {
         drawDia();
         showDia();
       });
 
+      var drawCaller2 = document.querySelector("#caller2");
+      var c2Card = document.querySelector("#c2ID");
+      drawCaller2.addEventListener("click", function(){
+        drawC2();
+        showC2();
+      });
+
+      var drawQues2 = document.querySelector("#q2Button");
+      var ques2 = document.querySelector("#question2");
+      drawQues2.addEventListener("click", function(){
+        resetQ1();
+        drawQ1();
+        showQ2();
+      })
+
+      
+      var songReq2 = document.querySelector("#s2Button");
+      var sReq2 = document.querySelector("#songReq2")
+      songReq2.addEventListener("click", function(){
+        resetS1();
+        drawS1();
+        showS2();
+      })
+
     </script>
+
+    <!-- SPADES DRAW AND RESET-->
+    <script>
+      var sb3Card = document.querySelector("#sb3");
+
+      //hit button
+      var drawSpadeCard = document.querySelector("#draw-spade");
+      drawSpadeCard.addEventListener("click", function () {
+        drawSpade();
+        showSpade();
+      });
+
+      var drawCaller3 = document.querySelector("#caller3");
+      var c3Card = document.querySelector("#c3ID");
+      drawCaller3.addEventListener("click", function(){
+        drawC2();
+        showC3();
+      });
+
+      var drawQues3 = document.querySelector("#q3Button");
+      var ques3 = document.querySelector("#question3");
+      drawQues3.addEventListener("click", function(){
+        resetQ1();
+        drawQ1();
+        showQ3();
+      })
+
+      
+      var songReq3 = document.querySelector("#s3Button");
+      var sReq3 = document.querySelector("#songReq3")
+      songReq3.addEventListener("click", function(){
+        resetS1();
+        drawS1();
+        showS3();
+      })
+    </script>
+
+    <!-- HEARTS DRAW AND RESET-->
+    <script>
+      var sb4Card = document.querySelector("#sb4");
+
+      //hit button
+      var drawHeartCard = document.querySelector("#draw-heart");
+      drawHeartCard.addEventListener("click", function () {
+        drawHeart();
+        showHeart();
+      });
+
+      var drawCaller4 = document.querySelector("#caller4");
+      var c4Card = document.querySelector("#c4ID");
+      drawCaller4.addEventListener("click", function(){
+        drawC2();
+        showC4();
+      });
+
+      var drawQues4 = document.querySelector("#q4Button");
+      var ques4 = document.querySelector("#question4");
+      drawQues4.addEventListener("click", function(){
+        resetQ1();
+        drawQ1();
+        showQ4();
+      })
+
+      
+      var songReq4 = document.querySelector("#s4Button");
+      var sReq4 = document.querySelector("#songReq4")
+      songReq4.addEventListener("click", function(){
+        resetS1();
+        drawS1();
+        showS4();
+      })
+    </script>
+    
   </body>
 </html>
